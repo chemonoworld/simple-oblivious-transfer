@@ -1,6 +1,6 @@
 # oblivious_transfer
 
-Rust playground for implementing ECDH-based oblivious transfer.
+Simple Implementation of 1-of-2 Oblivious Transferxxxx
 
 ## Setup
 

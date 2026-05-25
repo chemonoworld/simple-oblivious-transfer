@@ -1,3 +1,5 @@
 fn main() {
-    println!("oblivious_transfer: X25519 OT playground");
+    // initial setup: Alice has M_0, M_1 messages. Bob can select 1 of 2
+
+
 }
